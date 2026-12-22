@@ -35,5 +35,5 @@
 
 ## 📫 Connect
 
-💼 **LinkedIn:** [linkedin.com/in/wang-hsuan-312a59265](https://linkedin.com/in/wang-hsuan-312a59265)  
+💼 **LinkedIn:** [linkedin.com/in/hsuan-wang-312a59265](https://linkedin.com/in/hsuan-wang-312a59265)  
 📧 **Email:** [sshhaawwnn111@gmail.com](mailto:sshhaawwnn111@gmail.com)
